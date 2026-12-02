@@ -2,6 +2,7 @@
 https://trello.com/b/wqStm2zM/navigate-the-crow
 # Feedback
 https://docs.google.com/document/d/10nt-8TrMi2TMDSEjs9VDUfB7cB_kzcRLlvNLq-fguM4/edit?tab=t.0
+
 Summary
 - Colors are good and liked
 - Building feels good but it needs to be explained what everything does.
