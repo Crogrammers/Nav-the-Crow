@@ -2,6 +2,13 @@
 https://trello.com/b/wqStm2zM/navigate-the-crow
 # Feedback
 https://docs.google.com/document/d/10nt-8TrMi2TMDSEjs9VDUfB7cB_kzcRLlvNLq-fguM4/edit?tab=t.0
+Summary
+- Colors are good and liked
+- Building feels good but it needs to be explained what everything does.
+- Speed feels good, but the jumping felt off, want double jump or longer jump. Beak sometimes got stuck on things.
+- Difficulty is easy, needs more levels. Need to be able to restart.
+- Enjoyable and frustrating, mostly from building mechanics like not being able to change things after starting level.
+- You can get stuck to the sides of platforms.
 # Archive of previous builds
 Proof of concept (building) - https://nimacs.itch.io/nav-the-crow-proof-of-concept?secret=CVPyuinHWJnOVI4hTQZ1mHIDkw
 
