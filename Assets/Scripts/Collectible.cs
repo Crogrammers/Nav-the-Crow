@@ -7,7 +7,7 @@ using UnityEngine.SceneManagement;
 
 public class Collectible : MonoBehaviour
 {
-    public int coinCount = 25;
+    public static int coinCount = 25;
     public TextMeshProUGUI coinText;
 
     void Update()

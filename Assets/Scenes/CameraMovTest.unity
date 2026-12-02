@@ -289,7 +289,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 127208460}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!20 &127208462
 Camera:
   m_ObjectHideFlags: 0
@@ -1521,7 +1521,6 @@ MonoBehaviour:
   buildMode: {fileID: 11400000, guid: 58546d98cd9eb264586e194cd6aa648f, type: 2}
   isPaused: {fileID: 11400000, guid: ebd6fce34ce8cf347813de2e3f75a4cf, type: 2}
   floatVelocity: 0.015
-  cm: {fileID: 1508416465}
   startPosition: {x: 0, y: 0, z: 0}
   inGroundDumping: 0.95
 --- !u!50 &780432805
@@ -2001,7 +2000,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!81 &1125605944
 AudioListener:
   m_ObjectHideFlags: 0
@@ -3266,7 +3265,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c55f67c09ee3050499e338b8399d9491, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collectible
-  coinCount: 25
   coinText: {fileID: 1103951015}
 --- !u!1 &1557735065
 GameObject:

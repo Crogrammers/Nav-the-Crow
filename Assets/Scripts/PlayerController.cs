@@ -17,7 +17,7 @@ public class PlayerController : MonoBehaviour
     private bool firstJump = true;
     [SerializeField] private float floatVelocity=2;
 
-    public Collectible cm;
+    // public Collectible cm;
     public Vector3 startPosition;
 
     private SpriteRenderer spriteRenderer;
@@ -156,7 +156,7 @@ public class PlayerController : MonoBehaviour
         if(other.gameObject.CompareTag("Collectible"))
         {
             Destroy(other.gameObject);
-            cm.coinCount += 5;
+            Collectible.coinCount += 5;
         }
     }
 }
