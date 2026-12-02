@@ -17,6 +17,8 @@ The other building proof of concept (more recent/week 2) - https://nimacs.itch.i
 
 Vertical slice - https://nimacs.itch.io/nav-the-crow-vertical-slice?secret=8u2MJPjUt66Di0y3bXfj2XWzX8
 
+Feedback & Beta - https://nimacs.itch.io/nav-the-crow-feedback-beta?secret=UpOv8yzUN22oEpGXM7V7rmMBBU
+
 # Unity 6 CI/CD Boilerplate with GitHub Actions
 
 A Unity 6000.x project that teaches you proper CI/CD on GitHub:
