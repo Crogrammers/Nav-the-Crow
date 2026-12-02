@@ -7,8 +7,8 @@ public class CameraManager : MonoBehaviour
 {
     [SerializeField] private Camera playerCam, buildCam;
     [SerializeField] private Collider2D camArea;
-    [SerializeField] private float maxCamSize, minCamSize, zoomSpeed, moveSpeed;
-    [SerializeField] private BoolSO buildMode;
+    [SerializeField] private float /*maxCamSize,*/ minCamSize, zoomSpeed, moveSpeed;
+    [SerializeField] private BoolSO buildMode, isPaused;
     private Bounds bounds, camBounds;
 
     //float height = camera.orthographicSize;
@@ -39,6 +39,14 @@ public class CameraManager : MonoBehaviour
 
     private void CamMove()
     {
+        float maxCamSize = bounds.size.y / 2;
+        if (maxCamSize > bounds.size.x * Screen.height / Screen.width * 0.5f)
+        {
+            maxCamSize = bounds.size.x * Screen.height / Screen.width * 0.5f;
+            maxCamSize -= 0.01f;
+        }
+        Debug.Log(maxCamSize);
+
         float scroll = Input.GetAxis("Mouse ScrollWheel");
         Camera.main.orthographicSize -= scroll * zoomSpeed;
         Camera.main.orthographicSize = Mathf.Clamp(Camera.main.orthographicSize, minCamSize, maxCamSize);
