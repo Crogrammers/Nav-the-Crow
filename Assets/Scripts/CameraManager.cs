@@ -45,7 +45,6 @@ public class CameraManager : MonoBehaviour
             maxCamSize = bounds.size.x * Screen.height / Screen.width * 0.5f;
             maxCamSize -= 0.01f;
         }
-        Debug.Log(maxCamSize);
 
         float scroll = Input.GetAxis("Mouse ScrollWheel");
         Camera.main.orthographicSize -= scroll * zoomSpeed;
