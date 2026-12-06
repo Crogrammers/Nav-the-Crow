@@ -18,6 +18,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float floatVelocity=2;
 
     // public Collectible cm;
+    [SerializeField] private Animator animator;
     public Vector3 startPosition;
 
     private SpriteRenderer spriteRenderer;
@@ -66,6 +67,9 @@ public class PlayerController : MonoBehaviour
              rb.linearVelocity = new Vector2(-movementSpeed, rb.linearVelocity.y);
         else if (Input.GetKey(KeyCode.D))
              rb.linearVelocity = new Vector2(movementSpeed, rb.linearVelocity.y);
+
+        float moving = Mathf.Abs(Input.GetAxisRaw("Horizontal"));
+        animator.SetFloat("Speed", moving);
 
         // Jumping
         if ((isGrounded) &&
@@ -121,6 +125,21 @@ public class PlayerController : MonoBehaviour
         {
             spriteRenderer.flipX = true; // Face left
         }
+
+        // Jump/fall anims
+        if (Mathf.Round(rb.linearVelocityY) < -0.1)
+        {
+            animator.SetBool("IsFalling", true);
+            animator.SetBool("IsJumping", false);
+        } else if (Mathf.Round(rb.linearVelocityY) > 0.1)
+        {
+            animator.SetBool("IsFalling", false);
+            animator.SetBool("IsJumping", true);
+        } else if (Mathf.Round(rb.linearVelocityY) == 0)
+        {
+            animator.SetBool("IsFalling", false);
+            animator.SetBool("IsJumping", false);
+        }
     }
 
     void OnCollisionEnter2D(Collision2D other)
@@ -129,11 +148,13 @@ public class PlayerController : MonoBehaviour
         {
             isGrounded = true;
             firstJump = false;
+            animator.SetBool("InAir", false);
         }
         else if (other.gameObject.CompareTag("Build Material"))
         {
             isGrounded = true;
             firstJump = false;
+            animator.SetBool("InAir", false);
         }
     }
 
@@ -143,11 +164,14 @@ public class PlayerController : MonoBehaviour
         {
             isGrounded = false;
             firstJump = true;
+            animator.SetBool("InAir", true);
+
         }
         else if (other.gameObject.CompareTag("Build Material"))
         {
             isGrounded = false;
             firstJump = true;
+            animator.SetBool("InAir", true);
         }
     }
 
