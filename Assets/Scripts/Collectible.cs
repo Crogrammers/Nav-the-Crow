@@ -14,9 +14,10 @@ public class Collectible : MonoBehaviour
     {
         coinText.text = "Money: $" + coinCount.ToString();
 
-        if(coinCount == 0)
+        if(coinCount <= 0)
         {
             SceneManager.LoadScene("GameOver");
+            coinCount = 25;
         }
     }
 

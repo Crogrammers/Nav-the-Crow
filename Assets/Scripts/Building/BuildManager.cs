@@ -13,8 +13,7 @@ public class BuildManager : MonoBehaviour
     [SerializeField] BoolSO buildMode, isPaused;
     [SerializeField] private GameObjListSO grabableObjs, currentObjSO;
     [SerializeField] private TextMeshProUGUI costTEMPTHINGtext;
-    [SerializeField] private GameEvent onMaterialPlaced, onDistractionPlaced;
-    private int costTEMPTHINGGint = 0;
+    public static int costTEMPTHINGGint = 0;
 
     public void Spawn(GameObject spawn)
     {
@@ -89,16 +88,6 @@ public class BuildManager : MonoBehaviour
                 {
                     currentObj.position = new Vector3(RoundToGrid(mousePos).x, RoundToGrid(mousePos).y, transform.position.z);
                     currentObj.GetChild(0).gameObject.SetActive(false);
-
-                    if (currentObj.CompareTag("Build Material"))
-                    {
-                        onMaterialPlaced.Raise(this, null);
-                    }
-                    else if (currentObj.CompareTag("Distraction"))
-                    {
-                        onDistractionPlaced.Raise(this, null);
-                    }
-
                     currentObj = null;
                 }
                 else
@@ -109,7 +98,7 @@ public class BuildManager : MonoBehaviour
         {
             if (Input.GetMouseButtonDown(0) && grabableObjs.objsList.Count != 0)
                 currentObj = grabableObjs.objsList[0];
-           
+
             if (grabableObjs.objsList.Count != 0)
                 grabableObjs.objsList[0].GetChild(0).gameObject.SetActive(true);
         }
@@ -119,7 +108,7 @@ public class BuildManager : MonoBehaviour
             Destroy(grabableObjs.objsList[0].gameObject);
             currentObj = null;
 
-            costTEMPTHINGGint -= 1;
+            costTEMPTHINGGint -= 5;
         }
 
         currentObjSO.objsList[0] = currentObj;
