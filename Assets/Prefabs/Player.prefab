@@ -148,6 +148,7 @@ MonoBehaviour:
   isPaused: {fileID: 11400000, guid: ebd6fce34ce8cf347813de2e3f75a4cf, type: 2}
   floatVelocity: 0.015
   animator: {fileID: 5900446151689173420}
+  featherParticles: {fileID: 2822038776371158579, guid: 885c2ba5c1939df498cd48d18663bc47, type: 3}
   startPosition: {x: 0, y: 0, z: 0}
   inGroundDumping: 0.95
 --- !u!114 &2605342522346462084

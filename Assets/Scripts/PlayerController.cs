@@ -19,6 +19,7 @@ public class PlayerController : MonoBehaviour
 
     // public Collectible cm;
     [SerializeField] private Animator animator;
+    [SerializeField] private ParticleSystem featherParticles;
     public Vector3 startPosition;
 
     private SpriteRenderer spriteRenderer;
@@ -108,6 +109,8 @@ public class PlayerController : MonoBehaviour
             {*/
                 firstJump = false;
             //}
+
+            Instantiate(featherParticles, transform.position, Quaternion.identity);
         }
 
         if (isGrounded)
