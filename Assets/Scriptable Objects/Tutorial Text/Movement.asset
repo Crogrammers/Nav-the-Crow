@@ -15,7 +15,7 @@ MonoBehaviour:
   dialouge:
   - All done? Great!
   - Now you just need to get to the money!
-  - Your main goal is the wallet, (gray hexagon) but it's also good to get some of the spare change lying around the ground. (yellow hexagons)
+  - Your main goal is the wallet, but it's also good to get some of the spare change lying around the ground.
   - Use A/D to move, space to jump, and space again to double jump.
   - Don't fall or get caught by a cat, or you'll lose a life.
   - 'If you think you can''t make it to the wallet with what you''ve built, press R to go back into build mode. '
