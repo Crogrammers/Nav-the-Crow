@@ -300,7 +300,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -4422,7 +4422,6 @@ MonoBehaviour:
   isPaused: {fileID: 11400000, guid: ebd6fce34ce8cf347813de2e3f75a4cf, type: 2}
   grabableObjs: {fileID: 11400000, guid: 8bc148263a63f1548a8e6c4fa87ebc0e, type: 2}
   currentObjSO: {fileID: 11400000, guid: e055f9112d089a945a210755e0f64499, type: 2}
-  costTEMPTHINGtext: {fileID: 702095245}
   onMaterialPlaced: {fileID: 11400000, guid: 804c80313ad0ba34e94e9e1312eebb7b, type: 2}
   onDistractionPlaced: {fileID: 11400000, guid: 690de187028a84d48a99623d7c17ad94, type: 2}
 --- !u!4 &1484548977
@@ -5437,6 +5436,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collectible
   coinText: {fileID: 1781914812}
+  coinSound: {fileID: 0}
 --- !u!4 &1808153073
 Transform:
   m_ObjectHideFlags: 0

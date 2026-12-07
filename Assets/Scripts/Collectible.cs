@@ -10,6 +10,9 @@ public class Collectible : MonoBehaviour
     public static int coinCount = 25;
     public TextMeshProUGUI coinText;
 
+    public AudioClip coinSound;
+    private AudioSource audioSource;
+
     void Update()
     {
         coinText.text = "Money: $" + coinCount.ToString();
@@ -18,6 +21,14 @@ public class Collectible : MonoBehaviour
         {
             SceneManager.LoadScene("GameOver");
             coinCount = 25;
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            audioSource.PlayOneShot(coinSound, 1.0f);
         }
     }
 
