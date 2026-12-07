@@ -36,6 +36,11 @@ public class PlayerController : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
+    public void LoseMoney(int cost)
+    {
+        Collectible.coinCount -= cost;
+    }
+
     // Update is called once per frame
     void Update()
     {

@@ -12,9 +12,7 @@ public class BuildManager : MonoBehaviour
     [SerializeField] GameObject buildUI;
     [SerializeField] BoolSO buildMode, isPaused;
     [SerializeField] private GameObjListSO grabableObjs, currentObjSO;
-    [SerializeField] private TextMeshProUGUI costTEMPTHINGtext;
     [SerializeField] private GameEvent onMaterialPlaced, onDistractionPlaced;
-    public static int costTEMPTHINGGint = 0;
 
     public void Spawn(GameObject spawn)
     {
@@ -24,8 +22,6 @@ public class BuildManager : MonoBehaviour
         Vector3 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         currentObj = Instantiate(spawn, new Vector2(mousePos.x, mousePos.y), Quaternion.identity).transform;
         currentObj.GetChild(0).gameObject.SetActive(true);
-
-        costTEMPTHINGGint += 5;
     }
 
     public void SetBuildMode(bool boolean)
@@ -56,8 +52,6 @@ public class BuildManager : MonoBehaviour
         {
             buildUI.SetActive(false);
         }
-
-        costTEMPTHINGtext.text = $"Cost: {costTEMPTHINGGint}";
     }
 
     void EnterBuildMode()
@@ -118,8 +112,6 @@ public class BuildManager : MonoBehaviour
         {
             Destroy(grabableObjs.objsList[0].gameObject);
             currentObj = null;
-
-            costTEMPTHINGGint -= 5;
         }
 
         currentObjSO.objsList[0] = currentObj;

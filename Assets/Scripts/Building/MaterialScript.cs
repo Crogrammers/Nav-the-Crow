@@ -4,12 +4,19 @@ using UnityEngine;
 public class MaterialScript : MonoBehaviour
 {
     [SerializeField] private List<GameObject> touching;
+    [SerializeField] private GameEvent onObjectCreated, onObjectDestroyed;
     SpriteRenderer sr;
     private bool flashing;
 
     private void Start()
     {
         sr = GetComponent<SpriteRenderer>();
+        onObjectCreated.Raise(this, null);
+    }
+
+    private void OnDisable()
+    {
+        onObjectDestroyed.Raise(this, null);
     }
 
     private void Update()

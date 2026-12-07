@@ -23,8 +23,8 @@ public class MainMenuController : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            Collectible.coinCount -= BuildManager.costTEMPTHINGGint;
-            BuildManager.costTEMPTHINGGint = 0;
+            //Collectible.coinCount -= BuildManager.costTEMPTHINGGint;
+            //BuildManager.costTEMPTHINGGint = 0;
             if (Collectible.coinCount <= 0)
             {
                 SceneManager.LoadScene("GameOver");

@@ -110,6 +110,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MaterialScript
   touching: []
+  onObjectCreated: {fileID: 11400000, guid: 7a458c7a366e95f40a783733815b315a, type: 2}
+  onObjectDestroyed: {fileID: 11400000, guid: 7fa3b0bc002f1a44899b17d163f4ed85, type: 2}
 --- !u!50 &-4894769472993289795
 Rigidbody2D:
   serializedVersion: 5
@@ -149,7 +151,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3323627acee222e43a3dce819a381d9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GlassBrake
-  timeTillBreak: 3
+  timeTillBreak: 0.5
   breakTimer: 0
 --- !u!61 &238349423465541984
 BoxCollider2D:
