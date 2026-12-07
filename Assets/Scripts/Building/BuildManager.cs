@@ -25,7 +25,7 @@ public class BuildManager : MonoBehaviour
         currentObj = Instantiate(spawn, new Vector2(mousePos.x, mousePos.y), Quaternion.identity).transform;
         currentObj.GetChild(0).gameObject.SetActive(true);
 
-        costTEMPTHINGGint += 1;
+        costTEMPTHINGGint += 5;
     }
 
     public void SetBuildMode(bool boolean)
