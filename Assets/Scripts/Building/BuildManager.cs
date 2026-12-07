@@ -13,7 +13,7 @@ public class BuildManager : MonoBehaviour
     [SerializeField] BoolSO buildMode, isPaused;
     [SerializeField] private GameObjListSO grabableObjs, currentObjSO;
     [SerializeField] private TextMeshProUGUI costTEMPTHINGtext;
-    private int costTEMPTHINGGint = 0;
+    public static int costTEMPTHINGGint = 0;
 
     public void Spawn(GameObject spawn)
     {
@@ -108,7 +108,7 @@ public class BuildManager : MonoBehaviour
             Destroy(grabableObjs.objsList[0].gameObject);
             currentObj = null;
 
-            costTEMPTHINGGint -= 1;
+            costTEMPTHINGGint -= 5;
         }
 
         currentObjSO.objsList[0] = currentObj;
