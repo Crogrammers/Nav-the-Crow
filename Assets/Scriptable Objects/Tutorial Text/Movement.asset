@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 652e3f3a8ebb5574c92e179af55994aa, type: 3}
+  m_Name: Movement
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialTextSO
+  dialouge:
+  - All done? Great!
+  - Now you just need to get to the money!
+  - Your main goal is the wallet, (gray hexagon) but it's also good to get some of the spare change lying around the ground. (yellow hexagons)
+  - Use A/D to move, space to jump, and space again to double jump.
+  - Don't fall or get caught by a cat, or you'll lose a life.
+  - 'If you think you can''t make it to the wallet with what you''ve built, press R to go back into build mode. '
+  - 'Be careful, though, since going back into build mode costs a life! '

@@ -2694,6 +2694,8 @@ MonoBehaviour:
   grabableObjs: {fileID: 11400000, guid: 8bc148263a63f1548a8e6c4fa87ebc0e, type: 2}
   currentObjSO: {fileID: 11400000, guid: e055f9112d089a945a210755e0f64499, type: 2}
   costTEMPTHINGtext: {fileID: 1761720779}
+  onMaterialPlaced: {fileID: 11400000, guid: 804c80313ad0ba34e94e9e1312eebb7b, type: 2}
+  onDistractionPlaced: {fileID: 11400000, guid: 690de187028a84d48a99623d7c17ad94, type: 2}
 --- !u!4 &760490548
 Transform:
   m_ObjectHideFlags: 0

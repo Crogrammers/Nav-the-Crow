@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 652e3f3a8ebb5574c92e179af55994aa, type: 3}
+  m_Name: Intro
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialTextSO
+  dialouge:
+  - Hello son!
+  - Shame what happened to your wing, looks like you'll have to save up quite a bit of money for those hospital bills.
+  - Luckily, there are many humans to rob around the city!
+  - Without your flight, it may be a bit difficult to get to them though.
+  - You should try building something to make it easier to get to your target! (the gray hexagon)
+  - Your main options are glass and wood.
+  - Be careful! Glass breaks if you stand on it too long, though it is cheaper than wood.
+  - Try pressing the buttons on the bottom of the screen to buy materials for building.
+  - Then, move your mouse and click again when it's in a spot you like.
+  - 'If you make a mistake in your placement, you can always click on the object again to move it. '
