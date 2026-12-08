@@ -38,4 +38,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/L4.unity
     guid: 14f00db0821ac9643be64fd12cd16ca1
+  - enabled: 1
+    path: Assets/Scenes/GameOverGood.unity
+    guid: d0b95afae7abd0346ae005aeaae0053e
   m_configObjects: {}
