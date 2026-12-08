@@ -42,7 +42,7 @@ public class PauseManager : MonoBehaviour
     }
     public void ExitPauseMenu()
     {
-        isPaused.boolean = false;
-        pauseCanvas.SetActive(false);
+        isPaused.boolean = !isPaused.boolean;
+        pauseCanvas.SetActive(isPaused.boolean);
     }
 }
