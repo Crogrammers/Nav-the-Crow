@@ -7,8 +7,14 @@ public class WinScript : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            string scene;
+            if (Collectible.coinCount >= 65)
+            {
+                scene = "GameOverGood";
+            }
+            else scene = "GameOver";
             Destroy(gameObject);
-            SceneManager.LoadScene("Win"); 
+            SceneManager.LoadScene(scene); 
         }
     }
 }

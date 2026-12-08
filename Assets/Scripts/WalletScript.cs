@@ -33,7 +33,7 @@ public class WalletScript : MonoBehaviour
         Collectible.coinCount += 5 * livesSO.num;
         onWalletReached.Raise(this, null);
 
-        yield return new WaitForSeconds(3);
+        yield return new WaitForSeconds(1.5f);
         
         SceneManager.LoadScene("LevelSelect");
     }
