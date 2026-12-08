@@ -24,7 +24,6 @@ public class WalletScript : MonoBehaviour
                 SceneManager.LoadScene("GameOver");
             }
 
-            Debug.Log("the");
             StartCoroutine(Win());
         }
     }

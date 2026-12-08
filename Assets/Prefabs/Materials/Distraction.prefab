@@ -203,6 +203,7 @@ MonoBehaviour:
   touching: []
   onObjectCreated: {fileID: 11400000, guid: a95eb6472d2670c43b685488d4b5d2cb, type: 2}
   onObjectDestroyed: {fileID: 11400000, guid: d3af19a0a6a0344429c11530f8eaeda3, type: 2}
+  isBuilding: {fileID: 11400000, guid: 58546d98cd9eb264586e194cd6aa648f, type: 2}
 --- !u!61 &2081036553875415296
 BoxCollider2D:
   m_ObjectHideFlags: 0

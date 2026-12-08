@@ -5,6 +5,7 @@ public class MaterialScript : MonoBehaviour
 {
     [SerializeField] private List<GameObject> touching;
     [SerializeField] private GameEvent onObjectCreated, onObjectDestroyed;
+    [SerializeField] private BoolSO isBuilding;
     SpriteRenderer sr;
     private bool flashing;
 
@@ -16,7 +17,8 @@ public class MaterialScript : MonoBehaviour
 
     private void OnDisable()
     {
-        onObjectDestroyed.Raise(this, null);
+        if (isBuilding.boolean)
+            onObjectDestroyed.Raise(this, null);
     }
 
     private void Update()

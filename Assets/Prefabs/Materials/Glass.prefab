@@ -112,6 +112,7 @@ MonoBehaviour:
   touching: []
   onObjectCreated: {fileID: 11400000, guid: 7a458c7a366e95f40a783733815b315a, type: 2}
   onObjectDestroyed: {fileID: 11400000, guid: 7fa3b0bc002f1a44899b17d163f4ed85, type: 2}
+  isBuilding: {fileID: 11400000, guid: 58546d98cd9eb264586e194cd6aa648f, type: 2}
 --- !u!50 &-4894769472993289795
 Rigidbody2D:
   serializedVersion: 5
