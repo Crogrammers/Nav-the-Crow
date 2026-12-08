@@ -2793,6 +2793,7 @@ MonoBehaviour:
   TimeLabel: {fileID: 549927842}
   buildMode: {fileID: 11400000, guid: 58546d98cd9eb264586e194cd6aa648f, type: 2}
   isPaused: {fileID: 11400000, guid: ebd6fce34ce8cf347813de2e3f75a4cf, type: 2}
+  livesSO: {fileID: 11400000, guid: 68602c7567ef1644dabcfea78b24b3ba, type: 2}
   cm: {fileID: 0}
 --- !u!4 &893333107
 Transform:

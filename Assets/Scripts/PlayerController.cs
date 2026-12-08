@@ -23,6 +23,7 @@ public class PlayerController : MonoBehaviour
     public Vector3 startPosition;
 
     private SpriteRenderer spriteRenderer;
+    private bool finish = false;
 
     public float inGroundDumping;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -49,7 +50,7 @@ public class PlayerController : MonoBehaviour
         {
             resetCharacter();
         }
-        if (!buildMode.boolean && !isPaused.boolean)
+        if (!buildMode.boolean && !isPaused.boolean && !finish)
         {
             Move();
             rb.constraints = RigidbodyConstraints2D.FreezeRotation;
@@ -190,5 +191,11 @@ public class PlayerController : MonoBehaviour
             Destroy(other.gameObject);
             Collectible.coinCount += 5;
         }
+    }
+
+    public void Wallet()
+    {
+        animator.SetBool("Won", true);
+        finish = true;
     }
 }

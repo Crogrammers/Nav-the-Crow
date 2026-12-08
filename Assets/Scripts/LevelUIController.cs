@@ -12,6 +12,7 @@ public class LevelUIController : MonoBehaviour
     public TextMeshProUGUI TimeLabel;
 
     [SerializeField] private BoolSO buildMode, isPaused;
+    [SerializeField] private IntSO livesSO;
 
     public Collectible cm;
 
@@ -25,6 +26,8 @@ public class LevelUIController : MonoBehaviour
         LivesLabel.text = "Lives: " + lives;
         //ScoreLabel.text = "Money: $" + cm.coinCount;
         TimeLabel.text = "Time: " + totalTime.ToString(format: "0.0") + "s";
+
+        livesSO.num = lives;
     }
     public void Kill()
     {

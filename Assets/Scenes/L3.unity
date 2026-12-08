@@ -1489,6 +1489,7 @@ MonoBehaviour:
   TimeLabel: {fileID: 1816278909}
   buildMode: {fileID: 11400000, guid: 58546d98cd9eb264586e194cd6aa648f, type: 2}
   isPaused: {fileID: 11400000, guid: ebd6fce34ce8cf347813de2e3f75a4cf, type: 2}
+  livesSO: {fileID: 11400000, guid: 68602c7567ef1644dabcfea78b24b3ba, type: 2}
   cm: {fileID: 0}
 --- !u!4 &374889687
 Transform:
@@ -2232,7 +2233,6 @@ GameObject:
   - component: {fileID: 862131169}
   - component: {fileID: 862131168}
   - component: {fileID: 862131167}
-  - component: {fileID: 862131166}
   - component: {fileID: 862131170}
   m_Layer: 0
   m_Name: Wallet
@@ -2241,18 +2241,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &862131166
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 862131165}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 356dbaff7ad106741827a08ea0975bdf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WinScript
 --- !u!60 &862131167
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -2390,9 +2378,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 862131165}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c30b0cfb015cf1843a297a85d6a720ac, type: 3}
+  m_Script: {fileID: 11500000, guid: cd5602733e3ec194797f92e25c926287, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenuController
+  m_EditorClassIdentifier: Assembly-CSharp::WalletScript
+  livesSO: {fileID: 11400000, guid: 68602c7567ef1644dabcfea78b24b3ba, type: 2}
+  onWalletReached: {fileID: 11400000, guid: e79e3c45b415c6145b09d55348ed6754, type: 2}
 --- !u!1 &874759210
 GameObject:
   m_ObjectHideFlags: 0

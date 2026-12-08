@@ -1023,6 +1023,7 @@ GameObject:
   m_Component:
   - component: {fileID: 439328189}
   - component: {fileID: 439328188}
+  - component: {fileID: 439328190}
   m_Layer: 0
   m_Name: Directional Light
   m_TagString: Untagged
@@ -1110,6 +1111,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!114 &439328190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439328187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1 &442446295
 GameObject:
   m_ObjectHideFlags: 0
@@ -1121,8 +1151,7 @@ GameObject:
   - component: {fileID: 442446299}
   - component: {fileID: 442446298}
   - component: {fileID: 442446297}
-  - component: {fileID: 442446296}
-  - component: {fileID: 442446300}
+  - component: {fileID: 442446301}
   m_Layer: 0
   m_Name: Wallet
   m_TagString: Wallet
@@ -1130,18 +1159,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &442446296
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 442446295}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 356dbaff7ad106741827a08ea0975bdf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WinScript
 --- !u!60 &442446297
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -1270,7 +1287,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &442446300
+--- !u!114 &442446301
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1279,9 +1296,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 442446295}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c30b0cfb015cf1843a297a85d6a720ac, type: 3}
+  m_Script: {fileID: 11500000, guid: cd5602733e3ec194797f92e25c926287, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MainMenuController
+  m_EditorClassIdentifier: Assembly-CSharp::WalletScript
+  livesSO: {fileID: 11400000, guid: 68602c7567ef1644dabcfea78b24b3ba, type: 2}
+  onWalletReached: {fileID: 11400000, guid: e79e3c45b415c6145b09d55348ed6754, type: 2}
 --- !u!1 &454206378
 GameObject:
   m_ObjectHideFlags: 0
@@ -3508,6 +3527,7 @@ GameObject:
   - component: {fileID: 1210434381}
   - component: {fileID: 1210434383}
   - component: {fileID: 1210434382}
+  - component: {fileID: 1210434384}
   m_Layer: 0
   m_Name: Build Camera
   m_TagString: MainCamera
@@ -3589,6 +3609,50 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
+--- !u!114 &1210434384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1210434380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &1242428181
 GameObject:
   m_ObjectHideFlags: 0
@@ -4898,6 +4962,7 @@ MonoBehaviour:
   TimeLabel: {fileID: 133199044}
   buildMode: {fileID: 11400000, guid: 58546d98cd9eb264586e194cd6aa648f, type: 2}
   isPaused: {fileID: 11400000, guid: ebd6fce34ce8cf347813de2e3f75a4cf, type: 2}
+  livesSO: {fileID: 11400000, guid: 68602c7567ef1644dabcfea78b24b3ba, type: 2}
   cm: {fileID: 0}
 --- !u!4 &1856860053
 Transform:
